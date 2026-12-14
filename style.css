@@ -5,7 +5,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system
 a{color:var(--info)}
 .top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding:10px 16px;background:var(--card);border-bottom:1px solid var(--line)}
 .brand{font-weight:800;color:var(--ink);text-decoration:none;font-size:17px}
-#nav{display:flex;flex-wrap:wrap;gap:4px}
+#nav{display:flex;flex-wrap:wrap;gap:4px;flex:1}
+#lang{font-weight:800;min-width:46px}
 #nav a{padding:5px 11px;border-radius:99px;text-decoration:none;color:var(--mute);font-size:14.5px;font-weight:600}
 #nav a.on{background:var(--pri);color:#fff}
 main{max-width:980px;margin:0 auto;padding:18px 16px 40px}
